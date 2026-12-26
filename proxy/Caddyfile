@@ -172,3 +172,27 @@ https://zap.keepdata.net.br {
 		header_up X-Forwarded-Port 443
 	}
 }
+
+# Financeiro: public HTTPS, including the WAN 8799 to LAN 443 mapping.
+http://finc.keepdata.net.br {
+	redir https://finc.keepdata.net.br{uri} 308
+}
+
+https://finc.keepdata.net.br {
+	tls {
+		dns hostinger {env.HOSTINGER_API_TOKEN}
+	}
+	@alternate header Host finc.keepdata.net.br:8799
+	vars @alternate public_port 8799
+	@standard not header Host finc.keepdata.net.br:8799
+	vars @standard public_port 443
+	@landing path / /wordpress
+	redir @landing /wordpress/ 302
+	reverse_proxy /wordpress/* http://127.0.0.1:8081 {
+		header_up X-Forwarded-Proto https
+		header_up X-Forwarded-Port {vars.public_port}
+		header_up X-Forwarded-SSL on
+	}
+	@outside not path /wordpress/*
+	respond @outside 404
+}

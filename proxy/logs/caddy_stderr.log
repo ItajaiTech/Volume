@@ -1,118 +1,191 @@
-{"level":"info","ts":1796814768.6413314,"msg":"maxprocs: Leaving GOMAXPROCS=20: CPU quota undefined"}
-{"level":"info","ts":1796814768.6424594,"msg":"GOMEMLIMIT is updated","GOMEMLIMIT":30770952192,"previous":9223372036854775807}
-{"level":"info","ts":1796814768.6424594,"msg":"using config from file","file":"C:\\Volume\\proxy\\Caddyfile"}
-{"level":"warn","ts":1796814768.6430523,"msg":"Unnecessary header_up X-Forwarded-Host: the reverse proxy's default behavior is to pass headers to the upstream"}
-{"level":"info","ts":1796814768.6430523,"msg":"adapted config to JSON","adapter":"caddyfile"}
-{"level":"info","ts":1796814768.6747594,"logger":"admin","msg":"admin endpoint started","address":"localhost:2019","enforce_origin":false,"origins":["//127.0.0.1:2019","//localhost:2019","//[::1]:2019"]}
-{"level":"info","ts":1796814768.6771588,"logger":"tls.cache.maintenance","msg":"started background certificate maintenance","cache":"0x23b43095e800"}
-{"level":"info","ts":1796814768.7353635,"logger":"http.auto_https","msg":"server is listening only on the HTTPS port but has no TLS connection policies; adding one to enable TLS","server_name":"srv0","https_port":443}
-{"level":"info","ts":1796814768.7359293,"logger":"http.auto_https","msg":"automatic HTTP->HTTPS redirects are disabled","server_name":"srv0"}
-{"level":"warn","ts":1796814768.7364953,"logger":"http.auto_https","msg":"server is listening only on the HTTP port, so no automatic HTTPS will be applied to this server","server_name":"srv1","http_port":80}
-{"level":"info","ts":1796814768.737061,"logger":"http.auto_https","msg":"automatic HTTP->HTTPS redirects are disabled","server_name":"srv3"}
-{"level":"info","ts":1796814768.737061,"logger":"http.auto_https","msg":"automatic HTTP->HTTPS redirects are disabled","server_name":"srv4"}
-{"level":"info","ts":1796814768.7457106,"logger":"http","msg":"enabling HTTP/3 listener","addr":":443"}
-{"level":"info","ts":1796814768.7485623,"logger":"http.log","msg":"server running","name":"srv0","protocols":["h1","h2","h3"]}
-{"level":"warn","ts":1796814768.7491374,"logger":"http","msg":"HTTP/2 skipped because it requires TLS","network":"tcp","addr":":80"}
-{"level":"warn","ts":1796814768.749689,"logger":"http","msg":"HTTP/3 skipped because it requires TLS","network":"tcp","addr":":80"}
-{"level":"info","ts":1796814768.7502563,"logger":"http.log","msg":"server running","name":"srv1","protocols":["h1","h2","h3"]}
-{"level":"warn","ts":1796814768.7508433,"logger":"http","msg":"HTTP/2 skipped because it requires TLS","network":"tcp","addr":":8080"}
-{"level":"warn","ts":1796814768.7508433,"logger":"http","msg":"HTTP/3 skipped because it requires TLS","network":"tcp","addr":":8080"}
-{"level":"info","ts":1796814768.7514057,"logger":"http.log","msg":"server running","name":"srv2","protocols":["h1","h2","h3"]}
-{"level":"info","ts":1796814768.7520015,"logger":"http","msg":"enabling HTTP/3 listener","addr":":8443"}
-{"level":"info","ts":1796814768.7531998,"logger":"http.log","msg":"server running","name":"srv3","protocols":["h1","h2","h3"]}
-{"level":"info","ts":1796814768.7537618,"logger":"http","msg":"enabling HTTP/3 listener","addr":":8765"}
-{"level":"info","ts":1796814768.7581818,"logger":"http.log","msg":"server running","name":"srv4","protocols":["h1","h2","h3"]}
-{"level":"info","ts":1796814768.7588382,"logger":"http","msg":"enabling automatic TLS certificate management","domains":["ponto.admin","financeiro.test","kdt.local","api.keepdata.net.br","ponto.local","volume.local","volume.test","ponto.test","kdt.test","zap.keepdata.net.br","financeiro.local","192.168.1.10"]}
-{"level":"info","ts":1796814768.8230505,"logger":"tls","msg":"certificate is in configured renewal window based on expiration date","subjects":["ponto.test"],"expiration":1796825573,"ari_cert_id":"","next_ari_update":null,"renew_check_interval":600,"window_start":-6795364578.8713455,"window_end":-6795364578.8713455,"remaining":10804.1769496}
-{"level":"info","ts":1796814768.8308783,"logger":"tls","msg":"certificate is in configured renewal window based on expiration date","subjects":["kdt.local"],"expiration":1796825573,"ari_cert_id":"","next_ari_update":null,"renew_check_interval":600,"window_start":-6795364578.8713455,"window_end":-6795364578.8713455,"remaining":10804.1691218}
-{"level":"info","ts":1796814768.8308783,"logger":"tls","msg":"certificate is in configured renewal window based on expiration date","subjects":["volume.local"],"expiration":1796825573,"ari_cert_id":"","next_ari_update":null,"renew_check_interval":600,"window_start":-6795364578.8713455,"window_end":-6795364578.8713455,"remaining":10804.1691218}
-{"level":"info","ts":1796814768.8313956,"logger":"tls","msg":"certificate is in configured renewal window based on expiration date","subjects":["financeiro.local"],"expiration":1796825573,"ari_cert_id":"","next_ari_update":null,"renew_check_interval":600,"window_start":-6795364578.8713455,"window_end":-6795364578.8713455,"remaining":10804.1686044}
-{"level":"info","ts":1796814768.8379397,"logger":"tls","msg":"cleaning storage unit","storage":"FileStorage:C:\\Users\\WillianMiranda-Itaja\\AppData\\Roaming\\Caddy"}
-{"level":"info","ts":1796814768.839456,"logger":"tls","msg":"certificate is in configured renewal window based on expiration date","subjects":["kdt.test"],"expiration":1796825573,"ari_cert_id":"","next_ari_update":null,"renew_check_interval":600,"window_start":-6795364578.8713455,"window_end":-6795364578.8713455,"remaining":10804.1605441}
-{"level":"info","ts":1796814768.839456,"logger":"tls","msg":"certificate is in configured renewal window based on expiration date","subjects":[],"expiration":1796825573,"ari_cert_id":"","next_ari_update":null,"renew_check_interval":600,"window_start":-6795364578.8713455,"window_end":-6795364578.8713455,"remaining":10804.1605441}
-{"level":"info","ts":1796814768.8404527,"logger":"tls","msg":"certificate is in configured renewal window based on expiration date","subjects":["ponto.admin"],"expiration":1796825573,"ari_cert_id":"","next_ari_update":null,"renew_check_interval":600,"window_start":-6795364578.8713455,"window_end":-6795364578.8713455,"remaining":10804.1595473}
-{"level":"info","ts":1796814768.8463752,"logger":"tls","msg":"certificate is in configured renewal window based on expiration date","subjects":["volume.test"],"expiration":1796825573,"ari_cert_id":"","next_ari_update":null,"renew_check_interval":600,"window_start":-6795364578.8713455,"window_end":-6795364578.8713455,"remaining":10804.1536249}
-{"level":"info","ts":1796814768.8501587,"logger":"tls","msg":"certificate is in configured renewal window based on expiration date","subjects":["ponto.local"],"expiration":1796825573,"ari_cert_id":"","next_ari_update":null,"renew_check_interval":600,"window_start":-6795364578.8713455,"window_end":-6795364578.8713455,"remaining":10804.1498413}
-{"level":"info","ts":1796814768.8509336,"logger":"pki.ca.local","msg":"root certificate is already trusted by system","path":"storage:pki/authorities/local/root.crt"}
-{"level":"info","ts":1796814768.852087,"logger":"tls","msg":"certificate is in configured renewal window based on expiration date","subjects":["financeiro.test"],"expiration":1796825573,"ari_cert_id":"","next_ari_update":null,"renew_check_interval":600,"window_start":-6795364578.8713455,"window_end":-6795364578.8713455,"remaining":10804.1479129}
-{"level":"info","ts":1796814768.8614042,"logger":"tls.renew","msg":"acquiring lock","identifier":"ponto.test"}
-{"level":"info","ts":1796814768.8643136,"logger":"tls.renew","msg":"lock acquired","identifier":"ponto.test"}
-{"level":"info","ts":1796814768.8651202,"logger":"tls.renew","msg":"renewing certificate","identifier":"ponto.test","remaining":10804.1348798}
-{"level":"info","ts":1796814768.9039516,"msg":"autosaved config (load with --resume flag)","file":"C:\\Users\\WillianMiranda-Itaja\\AppData\\Roaming\\Caddy\\autosave.json"}
-{"level":"info","ts":1796814768.9039516,"msg":"serving initial configuration"}
-{"level":"info","ts":1796814768.9197352,"logger":"tls.renew","msg":"acquiring lock","identifier":"kdt.local"}
-{"level":"info","ts":1796814768.9235108,"logger":"tls.renew","msg":"lock acquired","identifier":"kdt.local"}
-{"level":"info","ts":1796814768.9247725,"logger":"tls.renew","msg":"acquiring lock","identifier":"volume.local"}
-{"level":"info","ts":1796814768.9261322,"logger":"tls.renew","msg":"acquiring lock","identifier":"kdt.test"}
-{"level":"info","ts":1796814768.925436,"logger":"tls.renew","msg":"acquiring lock","identifier":"financeiro.local"}
-{"level":"info","ts":1796814768.925436,"logger":"tls.renew","msg":"renewing certificate","identifier":"kdt.local","remaining":10804.074564}
-{"level":"info","ts":1796814768.9269745,"logger":"tls.renew","msg":"acquiring lock","identifier":"192.168.1.10"}
-{"level":"info","ts":1796814768.9340434,"logger":"tls.renew","msg":"lock acquired","identifier":"volume.local"}
-{"level":"info","ts":1796814768.9351325,"logger":"tls.renew","msg":"acquiring lock","identifier":"volume.test"}
-{"level":"info","ts":1796814768.938378,"logger":"tls.renew","msg":"acquiring lock","identifier":"financeiro.test"}
-{"level":"info","ts":1796814768.9367166,"logger":"tls.renew","msg":"renewing certificate","identifier":"volume.local","remaining":10804.0632835}
-{"level":"info","ts":1796814768.9367166,"logger":"tls.renew","msg":"certificate renewed successfully","identifier":"ponto.test","issuer":"local"}
-{"level":"info","ts":1796814768.940913,"logger":"tls.renew","msg":"releasing lock","identifier":"ponto.test"}
-{"level":"info","ts":1796814768.9388866,"logger":"tls.renew","msg":"acquiring lock","identifier":"ponto.admin"}
-{"level":"info","ts":1796814768.9403381,"logger":"tls.renew","msg":"acquiring lock","identifier":"ponto.local"}
-{"level":"info","ts":1796814768.943526,"logger":"tls","msg":"reloading managed certificate","identifiers":["ponto.test"]}
-{"level":"info","ts":1796814768.9367166,"logger":"tls","msg":"finished cleaning storage units"}
-{"level":"info","ts":1796814768.9532206,"logger":"tls.cache","msg":"replaced certificate in cache","subjects":["ponto.test"],"new_expiration":1796857969}
-{"level":"info","ts":1796814768.956657,"logger":"tls.renew","msg":"certificate renewed successfully","identifier":"kdt.local","issuer":"local"}
-{"level":"info","ts":1796814768.9597054,"logger":"tls.renew","msg":"releasing lock","identifier":"kdt.local"}
-{"level":"info","ts":1796814768.957422,"logger":"tls.renew","msg":"lock acquired","identifier":"kdt.test"}
-{"level":"info","ts":1796814768.9642222,"logger":"tls.renew","msg":"renewing certificate","identifier":"kdt.test","remaining":10804.0357777}
-{"level":"info","ts":1796814768.9649239,"logger":"tls","msg":"reloading managed certificate","identifiers":["kdt.local"]}
-{"level":"info","ts":1796814768.96662,"logger":"tls.renew","msg":"lock acquired","identifier":"192.168.1.10"}
-{"level":"info","ts":1796814768.968029,"logger":"tls.renew","msg":"renewing certificate","identifier":"192.168.1.10","remaining":10804.0319711}
-{"level":"info","ts":1796814768.969176,"logger":"tls.renew","msg":"lock acquired","identifier":"financeiro.local"}
-{"level":"info","ts":1796814768.972645,"logger":"tls.cache","msg":"replaced certificate in cache","subjects":["kdt.local"],"new_expiration":1796857969}
-{"level":"info","ts":1796814768.9732518,"logger":"tls.renew","msg":"renewing certificate","identifier":"financeiro.local","remaining":10804.0267481}
-{"level":"info","ts":1796814768.974369,"logger":"tls.renew","msg":"certificate renewed successfully","identifier":"volume.local","issuer":"local"}
-{"level":"info","ts":1796814768.9755213,"logger":"tls.renew","msg":"releasing lock","identifier":"volume.local"}
-{"level":"info","ts":1796814768.9772322,"logger":"tls.renew","msg":"lock acquired","identifier":"volume.test"}
-{"level":"info","ts":1796814768.9797254,"logger":"tls.renew","msg":"renewing certificate","identifier":"volume.test","remaining":10804.0202748}
-{"level":"info","ts":1796814768.984628,"logger":"tls","msg":"reloading managed certificate","identifiers":["volume.local"]}
-{"level":"info","ts":1796814768.9889245,"logger":"tls.cache","msg":"replaced certificate in cache","subjects":["volume.local"],"new_expiration":1796857969}
-{"level":"info","ts":1796814768.9918926,"logger":"tls.renew","msg":"certificate renewed successfully","identifier":"kdt.test","issuer":"local"}
-{"level":"info","ts":1796814768.9918926,"logger":"tls.renew","msg":"releasing lock","identifier":"kdt.test"}
-{"level":"info","ts":1796814768.9930837,"logger":"tls.renew","msg":"lock acquired","identifier":"financeiro.test"}
-{"level":"info","ts":1796814768.9947722,"logger":"tls.renew","msg":"renewing certificate","identifier":"financeiro.test","remaining":10804.0052278}
-{"level":"info","ts":1796814768.9966118,"logger":"tls","msg":"reloading managed certificate","identifiers":["kdt.test"]}
-{"level":"info","ts":1796814769.0020087,"logger":"tls.cache","msg":"replaced certificate in cache","subjects":["kdt.test"],"new_expiration":1796857969}
-{"level":"info","ts":1796814769.0065572,"logger":"tls.renew","msg":"lock acquired","identifier":"ponto.local"}
-{"level":"info","ts":1796814769.00971,"logger":"tls.renew","msg":"renewing certificate","identifier":"ponto.local","remaining":10803.99029}
-{"level":"info","ts":1796814769.010822,"logger":"tls.renew","msg":"lock acquired","identifier":"ponto.admin"}
-{"level":"info","ts":1796814769.011901,"logger":"tls.renew","msg":"certificate renewed successfully","identifier":"192.168.1.10","issuer":"local"}
-{"level":"info","ts":1796814769.0128891,"logger":"tls.renew","msg":"releasing lock","identifier":"192.168.1.10"}
-{"level":"info","ts":1796814769.013866,"logger":"tls","msg":"reloading managed certificate","identifiers":["192.168.1.10"]}
-{"level":"info","ts":1796814769.0128891,"logger":"tls.renew","msg":"renewing certificate","identifier":"ponto.admin","remaining":10803.9871109}
-{"level":"info","ts":1796814769.0197325,"logger":"tls.renew","msg":"certificate renewed successfully","identifier":"financeiro.local","issuer":"local"}
-{"level":"info","ts":1796814769.020242,"logger":"tls.renew","msg":"releasing lock","identifier":"financeiro.local"}
-{"level":"info","ts":1796814769.0212321,"logger":"tls","msg":"reloading managed certificate","identifiers":["financeiro.local"]}
-{"level":"info","ts":1796814769.0219364,"logger":"tls.cache","msg":"replaced certificate in cache","subjects":["192.168.1.10"],"new_expiration":1796857969}
-{"level":"info","ts":1796814769.0233798,"logger":"tls.renew","msg":"certificate renewed successfully","identifier":"volume.test","issuer":"local"}
-{"level":"info","ts":1796814769.0295384,"logger":"tls.renew","msg":"releasing lock","identifier":"volume.test"}
-{"level":"info","ts":1796814769.030715,"logger":"tls","msg":"reloading managed certificate","identifiers":["volume.test"]}
-{"level":"info","ts":1796814769.0283816,"logger":"tls.cache","msg":"replaced certificate in cache","subjects":["financeiro.local"],"new_expiration":1796857969}
-{"level":"info","ts":1796814769.0366142,"logger":"tls.renew","msg":"certificate renewed successfully","identifier":"financeiro.test","issuer":"local"}
-{"level":"info","ts":1796814769.0372748,"logger":"tls.cache","msg":"replaced certificate in cache","subjects":["volume.test"],"new_expiration":1796857969}
-{"level":"info","ts":1796814769.038143,"logger":"tls.renew","msg":"releasing lock","identifier":"financeiro.test"}
-{"level":"info","ts":1796814769.042122,"logger":"tls","msg":"reloading managed certificate","identifiers":["financeiro.test"]}
-{"level":"info","ts":1796814769.0454748,"logger":"tls.renew","msg":"certificate renewed successfully","identifier":"ponto.admin","issuer":"local"}
-{"level":"info","ts":1796814769.0460346,"logger":"tls.renew","msg":"releasing lock","identifier":"ponto.admin"}
-{"level":"info","ts":1796814769.0460346,"logger":"tls.renew","msg":"certificate renewed successfully","identifier":"ponto.local","issuer":"local"}
-{"level":"info","ts":1796814769.0467587,"logger":"tls","msg":"reloading managed certificate","identifiers":["ponto.admin"]}
-{"level":"info","ts":1796814769.0467587,"logger":"tls.renew","msg":"releasing lock","identifier":"ponto.local"}
-{"level":"info","ts":1796814769.0479143,"logger":"tls","msg":"reloading managed certificate","identifiers":["ponto.local"]}
-{"level":"info","ts":1796814769.0509827,"logger":"tls.cache","msg":"replaced certificate in cache","subjects":["financeiro.test"],"new_expiration":1796857969}
-{"level":"info","ts":1796814769.063694,"logger":"tls.cache","msg":"replaced certificate in cache","subjects":["ponto.local"],"new_expiration":1796857970}
-{"level":"info","ts":1796814769.064704,"logger":"tls.cache","msg":"replaced certificate in cache","subjects":["ponto.admin"],"new_expiration":1796857970}
-{"level":"info","ts":1796814769.667112,"logger":"http.acme_client","msg":"got renewal info","names":["zap.keepdata.net.br"],"window_start":1800123546,"window_end":1800278996,"selected_time":1800161929,"recheck_after":1796832800.667112,"explanation_url":""}
-{"level":"info","ts":1796814769.6733522,"logger":"tls","msg":"updated and stored ACME renewal information","identifiers":["zap.keepdata.net.br"],"cert_hash":"8f5178dec7b36808b0497869f19f09063257723a046e05f2470395ef3e8fa9c4","ari_unique_id":"uVnyjs8i8IbTN0j_dhQYuoLYVYc.Bq8vsLmLKXsOHwcRG9l-vL1U","cert_expiry":1802792101,"selected_time":1800189068,"next_update":1796832800.667112,"explanation_url":""}
-{"level":"info","ts":1796814769.6791353,"logger":"http.acme_client","msg":"got renewal info","names":["api.keepdata.net.br"],"window_start":1800044998,"window_end":1800200448,"selected_time":1800096345,"recheck_after":1796839432.6791353,"explanation_url":""}
-{"level":"info","ts":1796814769.6842246,"logger":"tls","msg":"updated and stored ACME renewal information","identifiers":["api.keepdata.net.br"],"cert_hash":"4bcb08888f9555c052c6abe28a0fdc1e66d1ad57a19ebf4f471cfd1ab0a0c67e","ari_unique_id":"uVnyjs8i8IbTN0j_dhQYuoLYVYc.BhtFkhGL_Fs06ZS5JhNKqYLs","cert_expiry":1802713553,"selected_time":1800084808,"next_update":1796839432.6791353,"explanation_url":""}
-{"level":"info","ts":1796833369.406666,"logger":"http.acme_client","msg":"got renewal info","names":["zap.keepdata.net.br"],"window_start":1800123546,"window_end":1800278996,"selected_time":1800124544,"recheck_after":1796852616.406666,"explanation_url":""}
-{"level":"info","ts":1796833369.4153643,"logger":"tls.cache.maintenance","msg":"updated and stored ACME renewal information","identifiers":["zap.keepdata.net.br"],"cert_hash":"8f5178dec7b36808b0497869f19f09063257723a046e05f2470395ef3e8fa9c4","ari_unique_id":"uVnyjs8i8IbTN0j_dhQYuoLYVYc.Bq8vsLmLKXsOHwcRG9l-vL1U","cert_expiry":1802792101,"selected_time":1800189068,"next_update":1796852616.406666,"explanation_url":""}
-{"level":"info","ts":1796839969.3751662,"logger":"http.acme_client","msg":"got renewal info","names":["api.keepdata.net.br"],"window_start":1800044998,"window_end":1800200448,"selected_time":1800092215,"recheck_after":1796859779.3751662,"explanation_url":""}
-{"level":"info","ts":1796839969.3819954,"logger":"tls.cache.maintenance","msg":"updated and stored ACME renewal information","identifiers":["api.keepdata.net.br"],"cert_hash":"4bcb08888f9555c052c6abe28a0fdc1e66d1ad57a19ebf4f471cfd1ab0a0c67e","ari_unique_id":"uVnyjs8i8IbTN0j_dhQYuoLYVYc.BhtFkhGL_Fs06ZS5JhNKqYLs","cert_expiry":1802713553,"selected_time":1800084808,"next_update":1796859779.3751662,"explanation_url":""}
+{"level":"info","ts":1798310713.0517833,"msg":"maxprocs: Leaving GOMAXPROCS=20: CPU quota undefined"}
+{"level":"info","ts":1798310713.0542912,"msg":"GOMEMLIMIT is updated","GOMEMLIMIT":30771114393,"previous":9223372036854775807}
+{"level":"info","ts":1798310713.0542912,"msg":"using config from file","file":"C:\\Volume\\proxy\\Caddyfile"}
+{"level":"warn","ts":1798310713.0552976,"msg":"Unnecessary header_up X-Forwarded-Host: the reverse proxy's default behavior is to pass headers to the upstream"}
+{"level":"info","ts":1798310713.0552976,"msg":"adapted config to JSON","adapter":"caddyfile"}
+{"level":"info","ts":1798310713.0735168,"logger":"admin","msg":"admin endpoint started","address":"localhost:2019","enforce_origin":false,"origins":["//[::1]:2019","//127.0.0.1:2019","//localhost:2019"]}
+{"level":"info","ts":1798310713.0740438,"logger":"tls.cache.maintenance","msg":"started background certificate maintenance","cache":"0x1040d2d3e580"}
+{"level":"info","ts":1798310713.0877156,"logger":"http.auto_https","msg":"server is listening only on the HTTPS port but has no TLS connection policies; adding one to enable TLS","server_name":"srv0","https_port":443}
+{"level":"info","ts":1798310713.0882485,"logger":"http.auto_https","msg":"automatic HTTP->HTTPS redirects are disabled","server_name":"srv0"}
+{"level":"warn","ts":1798310713.0882485,"logger":"http.auto_https","msg":"server is listening only on the HTTP port, so no automatic HTTPS will be applied to this server","server_name":"srv1","http_port":80}
+{"level":"info","ts":1798310713.0888433,"logger":"http.auto_https","msg":"automatic HTTP->HTTPS redirects are disabled","server_name":"srv3"}
+{"level":"info","ts":1798310713.0888433,"logger":"http.auto_https","msg":"automatic HTTP->HTTPS redirects are disabled","server_name":"srv4"}
+{"level":"info","ts":1798310713.0957584,"logger":"tls","msg":"cleaning storage unit","storage":"FileStorage:C:\\Users\\WillianMiranda\\AppData\\Roaming\\Caddy"}
+{"level":"info","ts":1798310713.1007257,"logger":"tls","msg":"finished cleaning storage units"}
+{"level":"warn","ts":1798310713.121226,"logger":"pki.ca.local","msg":"installing root certificate (you might be prompted for password)","path":"storage:pki/authorities/local/root.crt"}
+{"level":"info","ts":1798310713.1232305,"msg":"define JAVA_HOME environment variable to use the Java trust"}
+{"level":"info","ts":1798310713.1232305,"msg":"note: NSS support is not available on your platform"}
+{"level":"info","ts":1798310714.8210273,"msg":"certificate installed properly in windows trusts"}
+{"level":"info","ts":1798310714.823002,"logger":"http","msg":"enabling HTTP/3 listener","addr":":443"}
+{"level":"info","ts":1798310714.8235316,"logger":"http.log","msg":"server running","name":"srv0","protocols":["h1","h2","h3"]}
+{"level":"warn","ts":1798310714.8240666,"logger":"http","msg":"HTTP/2 skipped because it requires TLS","network":"tcp","addr":":80"}
+{"level":"warn","ts":1798310714.8246105,"logger":"http","msg":"HTTP/3 skipped because it requires TLS","network":"tcp","addr":":80"}
+{"level":"info","ts":1798310714.8246105,"logger":"http.log","msg":"server running","name":"srv1","protocols":["h1","h2","h3"]}
+{"level":"warn","ts":1798310714.8251367,"logger":"http","msg":"HTTP/2 skipped because it requires TLS","network":"tcp","addr":":8080"}
+{"level":"warn","ts":1798310714.8251367,"logger":"http","msg":"HTTP/3 skipped because it requires TLS","network":"tcp","addr":":8080"}
+{"level":"info","ts":1798310714.8251367,"logger":"http.log","msg":"server running","name":"srv2","protocols":["h1","h2","h3"]}
+{"level":"info","ts":1798310714.82568,"logger":"http","msg":"enabling HTTP/3 listener","addr":":8443"}
+{"level":"info","ts":1798310714.826264,"logger":"http.log","msg":"server running","name":"srv3","protocols":["h1","h2","h3"]}
+{"level":"info","ts":1798310714.8267949,"logger":"http","msg":"enabling HTTP/3 listener","addr":":8765"}
+{"level":"info","ts":1798310714.827332,"logger":"http.log","msg":"server running","name":"srv4","protocols":["h1","h2","h3"]}
+{"level":"info","ts":1798310714.827332,"logger":"http","msg":"enabling automatic TLS certificate management","domains":["api.keepdata.net.br","financeiro.local","financeiro.test","192.168.1.10","ponto.test","volume.test","kdt.local","kdt.test","zap.keepdata.net.br","ponto.local","volume.local","ponto.admin"]}
+{"level":"info","ts":1798310714.8294208,"msg":"autosaved config (load with --resume flag)","file":"C:\\Users\\WillianMiranda\\AppData\\Roaming\\Caddy\\autosave.json"}
+{"level":"info","ts":1798310714.8294208,"msg":"serving initial configuration"}
+{"level":"info","ts":1798310714.862738,"logger":"tls.obtain","msg":"acquiring lock","identifier":"financeiro.local"}
+{"level":"info","ts":1798310714.862738,"logger":"tls.obtain","msg":"acquiring lock","identifier":"volume.test"}
+{"level":"info","ts":1798310714.863434,"logger":"tls.obtain","msg":"acquiring lock","identifier":"ponto.admin"}
+{"level":"info","ts":1798310714.8642266,"logger":"tls.obtain","msg":"acquiring lock","identifier":"kdt.test"}
+{"level":"info","ts":1798310714.8642266,"logger":"tls.obtain","msg":"acquiring lock","identifier":"zap.keepdata.net.br"}
+{"level":"info","ts":1798310714.8647716,"logger":"tls.obtain","msg":"acquiring lock","identifier":"kdt.local"}
+{"level":"info","ts":1798310714.8647716,"logger":"tls.obtain","msg":"acquiring lock","identifier":"api.keepdata.net.br"}
+{"level":"info","ts":1798310714.865439,"logger":"tls.obtain","msg":"acquiring lock","identifier":"192.168.1.10"}
+{"level":"info","ts":1798310714.865439,"logger":"tls.obtain","msg":"acquiring lock","identifier":"ponto.local"}
+{"level":"info","ts":1798310714.8664951,"logger":"tls.obtain","msg":"acquiring lock","identifier":"financeiro.test"}
+{"level":"info","ts":1798310714.8664951,"logger":"tls.obtain","msg":"acquiring lock","identifier":"volume.local"}
+{"level":"info","ts":1798310714.8680885,"logger":"tls.obtain","msg":"acquiring lock","identifier":"ponto.test"}
+{"level":"info","ts":1798310714.8712459,"logger":"tls.obtain","msg":"lock acquired","identifier":"volume.test"}
+{"level":"info","ts":1798310714.8712459,"logger":"tls.obtain","msg":"lock acquired","identifier":"financeiro.local"}
+{"level":"info","ts":1798310714.873379,"logger":"tls.obtain","msg":"obtaining certificate","identifier":"volume.test"}
+{"level":"info","ts":1798310714.873379,"logger":"tls.obtain","msg":"lock acquired","identifier":"ponto.admin"}
+{"level":"info","ts":1798310714.87443,"logger":"tls.obtain","msg":"obtaining certificate","identifier":"financeiro.local"}
+{"level":"info","ts":1798310714.875475,"logger":"tls.obtain","msg":"lock acquired","identifier":"kdt.test"}
+{"level":"info","ts":1798310714.8765225,"logger":"tls.obtain","msg":"lock acquired","identifier":"zap.keepdata.net.br"}
+{"level":"info","ts":1798310714.8805833,"logger":"tls.obtain","msg":"lock acquired","identifier":"192.168.1.10"}
+{"level":"info","ts":1798310714.8794408,"logger":"tls.obtain","msg":"lock acquired","identifier":"kdt.local"}
+{"level":"info","ts":1798310714.884953,"logger":"tls.obtain","msg":"obtaining certificate","identifier":"kdt.local"}
+{"level":"info","ts":1798310714.8805833,"logger":"tls.obtain","msg":"lock acquired","identifier":"api.keepdata.net.br"}
+{"level":"info","ts":1798310714.8813796,"logger":"tls.obtain","msg":"obtaining certificate","identifier":"zap.keepdata.net.br"}
+{"level":"info","ts":1798310714.8775828,"logger":"tls.obtain","msg":"obtaining certificate","identifier":"ponto.admin"}
+{"level":"info","ts":1798310714.891865,"logger":"tls.obtain","msg":"lock acquired","identifier":"ponto.test"}
+{"level":"info","ts":1798310714.8794408,"logger":"tls.obtain","msg":"obtaining certificate","identifier":"kdt.test"}
+{"level":"info","ts":1798310714.8877618,"logger":"tls.obtain","msg":"obtaining certificate","identifier":"api.keepdata.net.br"}
+{"level":"info","ts":1798310714.8905516,"logger":"tls.obtain","msg":"lock acquired","identifier":"ponto.local"}
+{"level":"info","ts":1798310714.8905516,"logger":"tls.obtain","msg":"lock acquired","identifier":"financeiro.test"}
+{"level":"info","ts":1798310714.8898787,"logger":"http","msg":"creating new account because no account for configured email is known to us","email":"","ca":"https://acme-v02.api.letsencrypt.org/directory","error":"open C:\\Users\\WillianMiranda\\AppData\\Roaming\\Caddy\\acme\\acme-v02.api.letsencrypt.org-directory\\users\\default\\default.json: O sistema não pode encontrar o caminho especificado."}
+{"level":"info","ts":1798310714.90324,"logger":"http","msg":"ACME account has empty status; registering account with ACME server","contact":[],"location":""}
+{"level":"info","ts":1798310714.8820167,"logger":"tls.obtain","msg":"obtaining certificate","identifier":"192.168.1.10"}
+{"level":"info","ts":1798310714.894285,"logger":"tls.obtain","msg":"obtaining certificate","identifier":"ponto.test"}
+{"level":"info","ts":1798310714.9000394,"logger":"http","msg":"creating new account because no account for configured email is known to us","email":"","ca":"https://acme-v02.api.letsencrypt.org/directory","error":"open C:\\Users\\WillianMiranda\\AppData\\Roaming\\Caddy\\acme\\acme-v02.api.letsencrypt.org-directory\\users\\default\\default.json: O sistema não pode encontrar o caminho especificado."}
+{"level":"info","ts":1798310714.9000394,"logger":"tls.obtain","msg":"obtaining certificate","identifier":"ponto.local"}
+{"level":"info","ts":1798310714.9016776,"logger":"tls.obtain","msg":"obtaining certificate","identifier":"financeiro.test"}
+{"level":"info","ts":1798310714.8932452,"logger":"tls.obtain","msg":"lock acquired","identifier":"volume.local"}
+{"level":"info","ts":1798310714.9103246,"logger":"tls.obtain","msg":"certificate obtained successfully","identifier":"volume.test","issuer":"local"}
+{"level":"info","ts":1798310714.9262354,"logger":"tls.obtain","msg":"releasing lock","identifier":"volume.test"}
+{"level":"info","ts":1798310714.927239,"logger":"tls.obtain","msg":"obtaining certificate","identifier":"volume.local"}
+{"level":"info","ts":1798310714.927239,"logger":"http","msg":"creating new account because no account for configured email is known to us","email":"","ca":"https://acme-v02.api.letsencrypt.org/directory","error":"open C:\\Users\\WillianMiranda\\AppData\\Roaming\\Caddy\\acme\\acme-v02.api.letsencrypt.org-directory\\users\\default\\default.json: O sistema não pode encontrar o caminho especificado."}
+{"level":"info","ts":1798310714.9108531,"logger":"http","msg":"ACME account has empty status; registering account with ACME server","contact":[],"location":""}
+{"level":"info","ts":1798310714.9537065,"logger":"tls.obtain","msg":"certificate obtained successfully","identifier":"kdt.local","issuer":"local"}
+{"level":"info","ts":1798310714.9547067,"logger":"tls.obtain","msg":"releasing lock","identifier":"kdt.local"}
+{"level":"info","ts":1798310714.9793284,"logger":"tls.obtain","msg":"certificate obtained successfully","identifier":"financeiro.local","issuer":"local"}
+{"level":"info","ts":1798310714.9798331,"logger":"tls.obtain","msg":"certificate obtained successfully","identifier":"ponto.admin","issuer":"local"}
+{"level":"info","ts":1798310714.9823985,"logger":"tls.obtain","msg":"releasing lock","identifier":"ponto.admin"}
+{"level":"info","ts":1798310714.9816263,"logger":"tls.obtain","msg":"releasing lock","identifier":"financeiro.local"}
+{"level":"info","ts":1798310714.9951184,"logger":"tls.obtain","msg":"certificate obtained successfully","identifier":"kdt.test","issuer":"local"}
+{"level":"info","ts":1798310714.9951184,"logger":"tls.obtain","msg":"certificate obtained successfully","identifier":"192.168.1.10","issuer":"local"}
+{"level":"info","ts":1798310715.004371,"logger":"tls.obtain","msg":"releasing lock","identifier":"kdt.test"}
+{"level":"info","ts":1798310715.004371,"logger":"tls.obtain","msg":"certificate obtained successfully","identifier":"ponto.test","issuer":"local"}
+{"level":"info","ts":1798310715.0061967,"logger":"tls.obtain","msg":"releasing lock","identifier":"192.168.1.10"}
+{"level":"info","ts":1798310715.009664,"logger":"tls.obtain","msg":"releasing lock","identifier":"ponto.test"}
+{"level":"info","ts":1798310715.009664,"logger":"tls.obtain","msg":"certificate obtained successfully","identifier":"ponto.local","issuer":"local"}
+{"level":"info","ts":1798310715.009664,"logger":"tls.obtain","msg":"certificate obtained successfully","identifier":"volume.local","issuer":"local"}
+{"level":"info","ts":1798310715.0102031,"logger":"tls.obtain","msg":"certificate obtained successfully","identifier":"financeiro.test","issuer":"local"}
+{"level":"info","ts":1798310715.0102031,"logger":"tls.obtain","msg":"releasing lock","identifier":"ponto.local"}
+{"level":"info","ts":1798310715.0107374,"logger":"tls.obtain","msg":"releasing lock","identifier":"volume.local"}
+{"level":"info","ts":1798310715.0107374,"logger":"tls.obtain","msg":"releasing lock","identifier":"financeiro.test"}
+{"level":"info","ts":1798310715.9734368,"logger":"http","msg":"new ACME account registered","contact":[],"status":"valid"}
+{"level":"info","ts":1798310715.9847639,"logger":"http","msg":"waiting on internal rate limiter","identifiers":["zap.keepdata.net.br"],"ca":"https://acme-v02.api.letsencrypt.org/directory","account":""}
+{"level":"info","ts":1798310715.9853373,"logger":"http","msg":"done waiting on internal rate limiter","identifiers":["zap.keepdata.net.br"],"ca":"https://acme-v02.api.letsencrypt.org/directory","account":""}
+{"level":"info","ts":1798310715.9853373,"logger":"http","msg":"using ACME account","account_id":"https://acme-v02.api.letsencrypt.org/acme/acct/4165158886","account_contact":[]}
+{"level":"info","ts":1798310716.3933477,"logger":"http.acme_client","msg":"trying to solve challenge","identifier":"zap.keepdata.net.br","challenge_type":"dns-01","ca":"https://acme-v02.api.letsencrypt.org/directory"}
+{"level":"info","ts":1798310716.9506874,"logger":"http","msg":"account has already been registered; reloaded","contact":[],"status":"valid","location":"https://acme-v02.api.letsencrypt.org/acme/acct/4165158886"}
+{"level":"info","ts":1798310716.9518783,"logger":"http","msg":"waiting on internal rate limiter","identifiers":["api.keepdata.net.br"],"ca":"https://acme-v02.api.letsencrypt.org/directory","account":""}
+{"level":"info","ts":1798310716.9518783,"logger":"http","msg":"done waiting on internal rate limiter","identifiers":["api.keepdata.net.br"],"ca":"https://acme-v02.api.letsencrypt.org/directory","account":""}
+{"level":"info","ts":1798310716.9524364,"logger":"http","msg":"using ACME account","account_id":"https://acme-v02.api.letsencrypt.org/acme/acct/4165158886","account_contact":[]}
+{"level":"info","ts":1798310717.5492036,"logger":"http.acme_client","msg":"trying to solve challenge","identifier":"api.keepdata.net.br","challenge_type":"dns-01","ca":"https://acme-v02.api.letsencrypt.org/directory"}
+{"level":"info","ts":1798310727.1955495,"logger":"http.acme_client","msg":"authorization finalized","identifier":"zap.keepdata.net.br","authz_status":"valid"}
+{"level":"info","ts":1798310727.1961834,"logger":"http.acme_client","msg":"validations succeeded; finalizing order","order":"https://acme-v02.api.letsencrypt.org/acme/order/4165158886/599465123186"}
+{"level":"info","ts":1798310728.1346414,"logger":"http.acme_client","msg":"got renewal info","names":["zap.keepdata.net.br"],"window_start":1803414661,"window_end":1803570110,"selected_time":1803548134,"recheck_after":1798332002.1346414,"explanation_url":""}
+{"level":"info","ts":1798310728.5174491,"logger":"http.acme_client","msg":"got renewal info","names":["zap.keepdata.net.br"],"window_start":1803414661,"window_end":1803570110,"selected_time":1803461995,"recheck_after":1798328173.5174491,"explanation_url":""}
+{"level":"info","ts":1798310728.8965492,"logger":"http.acme_client","msg":"got renewal info","names":["zap.keepdata.net.br"],"window_start":1803414661,"window_end":1803570110,"selected_time":1803414674,"recheck_after":1798332426.8965492,"explanation_url":""}
+{"level":"info","ts":1798310728.8971038,"logger":"http.acme_client","msg":"successfully downloaded available certificate chains","count":3,"first_url":"https://acme-v02.api.letsencrypt.org/acme/cert/053fb0fa2836cfdd9e63e42d7a9034179a24"}
+{"level":"info","ts":1798310728.9106169,"logger":"tls.obtain","msg":"certificate obtained successfully","identifier":"zap.keepdata.net.br","issuer":"acme-v02.api.letsencrypt.org-directory"}
+{"level":"info","ts":1798310728.9111602,"logger":"tls.obtain","msg":"releasing lock","identifier":"zap.keepdata.net.br"}
+{"level":"error","ts":1798310839.8058147,"logger":"tls.obtain","msg":"could not get certificate from issuer","identifier":"api.keepdata.net.br","issuer":"acme-v02.api.letsencrypt.org-directory","error":"[api.keepdata.net.br] solving challenges: waiting for solver certmagic.solverWrapper to be ready: timed out waiting for record to fully propagate; verify DNS provider configuration is correct - last error: <nil> (order=https://acme-v02.api.letsencrypt.org/acme/order/4165158886/599465128836) (ca=https://acme-v02.api.letsencrypt.org/directory)"}
+{"level":"error","ts":1798310839.8065925,"logger":"tls.obtain","msg":"will retry","error":"[api.keepdata.net.br] Obtain: [api.keepdata.net.br] solving challenges: waiting for solver certmagic.solverWrapper to be ready: timed out waiting for record to fully propagate; verify DNS provider configuration is correct - last error: <nil> (order=https://acme-v02.api.letsencrypt.org/acme/order/4165158886/599465128836) (ca=https://acme-v02.api.letsencrypt.org/directory)","attempt":1,"retrying_in":60,"elapsed":124.9193583,"max_duration":2592000}
+{"level":"info","ts":1798310899.8082757,"logger":"tls.obtain","msg":"obtaining certificate","identifier":"api.keepdata.net.br"}
+{"level":"info","ts":1798310899.8112059,"logger":"http","msg":"creating new account because no account for configured email is known to us","email":"","ca":"https://acme-staging-v02.api.letsencrypt.org/directory","error":"open C:\\Users\\WillianMiranda\\AppData\\Roaming\\Caddy\\acme\\acme-staging-v02.api.letsencrypt.org-directory\\users\\default\\default.json: O sistema não pode encontrar o caminho especificado."}
+{"level":"info","ts":1798310899.8117893,"logger":"http","msg":"ACME account has empty status; registering account with ACME server","contact":[],"location":""}
+{"level":"info","ts":1798310899.8153617,"logger":"http","msg":"creating new account because no account for configured email is known to us","email":"","ca":"https://acme-staging-v02.api.letsencrypt.org/directory","error":"open C:\\Users\\WillianMiranda\\AppData\\Roaming\\Caddy\\acme\\acme-staging-v02.api.letsencrypt.org-directory\\users\\default\\default.json: O sistema não pode encontrar o caminho especificado."}
+{"level":"info","ts":1798310900.817206,"logger":"http","msg":"new ACME account registered","contact":[],"status":"valid"}
+{"level":"info","ts":1798310900.8249168,"logger":"http","msg":"using ACME account","account_id":"https://acme-staging-v02.api.letsencrypt.org/acme/acct/399605544","account_contact":[]}
+{"level":"info","ts":1798310901.2213628,"logger":"http.acme_client","msg":"trying to solve challenge","identifier":"api.keepdata.net.br","challenge_type":"dns-01","ca":"https://acme-staging-v02.api.letsencrypt.org/directory"}
+{"level":"info","ts":1798310951.1299675,"logger":"http.acme_client","msg":"authorization finalized","identifier":"api.keepdata.net.br","authz_status":"valid"}
+{"level":"info","ts":1798310951.1304793,"logger":"http.acme_client","msg":"validations succeeded; finalizing order","order":"https://acme-staging-v02.api.letsencrypt.org/acme/order/399605544/56072413754"}
+{"level":"info","ts":1798310958.0711172,"logger":"http.acme_client","msg":"got renewal info","names":["api.keepdata.net.br"],"window_start":1801939750,"window_end":1802050272,"selected_time":1801956636,"recheck_after":1798328676.0711172,"explanation_url":""}
+{"level":"info","ts":1798310958.445192,"logger":"http.acme_client","msg":"got renewal info","names":["api.keepdata.net.br"],"window_start":1801939750,"window_end":1802050272,"selected_time":1802037723,"recheck_after":1798334852.445192,"explanation_url":""}
+{"level":"info","ts":1798310958.8331056,"logger":"http.acme_client","msg":"got renewal info","names":["api.keepdata.net.br"],"window_start":1801939750,"window_end":1802050272,"selected_time":1802024956,"recheck_after":1798336592.8331056,"explanation_url":""}
+{"level":"info","ts":1798310958.8337753,"logger":"http.acme_client","msg":"successfully downloaded available certificate chains","count":3,"first_url":"https://acme-staging-v02.api.letsencrypt.org/acme/cert/2c15ad5101b7e0373e6bf94dbd790a84b7bd"}
+{"level":"info","ts":1798310958.8349693,"logger":"http","msg":"waiting on internal rate limiter","identifiers":["api.keepdata.net.br"],"ca":"https://acme-v02.api.letsencrypt.org/directory","account":""}
+{"level":"info","ts":1798310958.8355095,"logger":"http","msg":"done waiting on internal rate limiter","identifiers":["api.keepdata.net.br"],"ca":"https://acme-v02.api.letsencrypt.org/directory","account":""}
+{"level":"info","ts":1798310958.8355095,"logger":"http","msg":"using ACME account","account_id":"https://acme-v02.api.letsencrypt.org/acme/acct/4165158886","account_contact":[]}
+{"level":"info","ts":1798310959.460282,"logger":"http.acme_client","msg":"trying to solve challenge","identifier":"api.keepdata.net.br","challenge_type":"dns-01","ca":"https://acme-v02.api.letsencrypt.org/directory"}
+{"level":"error","ts":1798310971.6038926,"logger":"http.acme_client","msg":"challenge failed","identifier":"api.keepdata.net.br","challenge_type":"dns-01","problem":{"type":"urn:ietf:params:acme:error:unauthorized","title":"","detail":"During secondary validation: Incorrect TXT record \"k9W51l5uUVmJGDAhdZLPtphph77DUngmESFyJuBfNmw\" found at _acme-challenge.api.keepdata.net.br","instance":"","subproblems":null}}
+{"level":"error","ts":1798310971.6043985,"logger":"http.acme_client","msg":"validating authorization","identifier":"api.keepdata.net.br","problem":{"type":"urn:ietf:params:acme:error:unauthorized","title":"","detail":"During secondary validation: Incorrect TXT record \"k9W51l5uUVmJGDAhdZLPtphph77DUngmESFyJuBfNmw\" found at _acme-challenge.api.keepdata.net.br","instance":"","subproblems":null},"order":"https://acme-v02.api.letsencrypt.org/acme/order/4165158886/599466266696","attempt":1,"max_attempts":3}
+{"level":"error","ts":1798310971.6049776,"logger":"tls.obtain","msg":"could not get certificate from issuer","identifier":"api.keepdata.net.br","issuer":"acme-v02.api.letsencrypt.org-directory","error":"HTTP 403 urn:ietf:params:acme:error:unauthorized - During secondary validation: Incorrect TXT record \"k9W51l5uUVmJGDAhdZLPtphph77DUngmESFyJuBfNmw\" found at _acme-challenge.api.keepdata.net.br"}
+{"level":"info","ts":1798310971.6049776,"logger":"tls.obtain","msg":"releasing lock","identifier":"api.keepdata.net.br"}
+{"level":"error","ts":1798310971.6062467,"logger":"tls","msg":"job failed","error":"api.keepdata.net.br: obtaining certificate: [api.keepdata.net.br] Obtain: [api.keepdata.net.br] solving challenge: api.keepdata.net.br: [api.keepdata.net.br] authorization failed: HTTP 403 urn:ietf:params:acme:error:unauthorized - During secondary validation: Incorrect TXT record \"k9W51l5uUVmJGDAhdZLPtphph77DUngmESFyJuBfNmw\" found at _acme-challenge.api.keepdata.net.br (ca=https://acme-v02.api.letsencrypt.org/directory)"}
+{"level":"info","ts":1798312231.6746783,"logger":"admin.api","msg":"received request","method":"POST","host":"localhost:2019","uri":"/load","remote_ip":"127.0.0.1","remote_port":"57002","headers":{"Accept-Encoding":["gzip"],"User-Agent":["Go-http-client/1.1"],"Content-Length":["8784"],"Caddy-Config-Source-Adapter":["caddyfile"],"Caddy-Config-Source-File":["C:\\Volume\\proxy\\Caddyfile"],"Content-Type":["application/json"],"Origin":["http://localhost:2019"]}}
+{"level":"info","ts":1798312231.680761,"logger":"admin","msg":"admin endpoint started","address":"localhost:2019","enforce_origin":false,"origins":["//localhost:2019","//[::1]:2019","//127.0.0.1:2019"]}
+{"level":"info","ts":1798312231.683423,"logger":"http.auto_https","msg":"server is listening only on the HTTPS port but has no TLS connection policies; adding one to enable TLS","server_name":"srv0","https_port":443}
+{"level":"info","ts":1798312231.6839828,"logger":"http.auto_https","msg":"automatic HTTP->HTTPS redirects are disabled","server_name":"srv0"}
+{"level":"warn","ts":1798312231.6845484,"logger":"http.auto_https","msg":"server is listening only on the HTTP port, so no automatic HTTPS will be applied to this server","server_name":"srv1","http_port":80}
+{"level":"info","ts":1798312231.6845484,"logger":"http.auto_https","msg":"automatic HTTP->HTTPS redirects are disabled","server_name":"srv3"}
+{"level":"info","ts":1798312231.6845484,"logger":"http.auto_https","msg":"automatic HTTP->HTTPS redirects are disabled","server_name":"srv4"}
+{"level":"info","ts":1798312231.686773,"logger":"http","msg":"enabling HTTP/3 listener","addr":":8765"}
+{"level":"info","ts":1798312231.6873124,"logger":"http.log","msg":"server running","name":"srv4","protocols":["h1","h2","h3"]}
+{"level":"info","ts":1798312231.6873124,"logger":"http","msg":"enabling HTTP/3 listener","addr":":443"}
+{"level":"info","ts":1798312231.6878707,"logger":"http.log","msg":"server running","name":"srv0","protocols":["h1","h2","h3"]}
+{"level":"warn","ts":1798312231.6878707,"logger":"http","msg":"HTTP/2 skipped because it requires TLS","network":"tcp","addr":":80"}
+{"level":"warn","ts":1798312231.6878707,"logger":"http","msg":"HTTP/3 skipped because it requires TLS","network":"tcp","addr":":80"}
+{"level":"info","ts":1798312231.6907332,"logger":"http.log","msg":"server running","name":"srv1","protocols":["h1","h2","h3"]}
+{"level":"warn","ts":1798312231.6907332,"logger":"http","msg":"HTTP/2 skipped because it requires TLS","network":"tcp","addr":":8080"}
+{"level":"warn","ts":1798312231.6907332,"logger":"http","msg":"HTTP/3 skipped because it requires TLS","network":"tcp","addr":":8080"}
+{"level":"info","ts":1798312231.6912827,"logger":"http.log","msg":"server running","name":"srv2","protocols":["h1","h2","h3"]}
+{"level":"info","ts":1798312231.6912827,"logger":"http","msg":"enabling HTTP/3 listener","addr":":8443"}
+{"level":"info","ts":1798312231.691891,"logger":"http.log","msg":"server running","name":"srv3","protocols":["h1","h2","h3"]}
+{"level":"info","ts":1798312231.691891,"logger":"http","msg":"enabling automatic TLS certificate management","domains":["finc.keepdata.net.br","financeiro.local","financeiro.test","ponto.local","zap.keepdata.net.br","ponto.admin","kdt.local","volume.local","ponto.test","kdt.test","192.168.1.10","api.keepdata.net.br","volume.test"]}
+{"level":"info","ts":1798312231.6946766,"logger":"pki.ca.local","msg":"root certificate is already trusted by system","path":"storage:pki/authorities/local/root.crt"}
+{"level":"info","ts":1798312231.695221,"logger":"http","msg":"servers shutting down with eternal grace period"}
+{"level":"info","ts":1798312231.6969051,"msg":"autosaved config (load with --resume flag)","file":"C:\\Users\\WillianMiranda\\AppData\\Roaming\\Caddy\\autosave.json"}
+{"level":"info","ts":1798312231.6974425,"logger":"admin.api","msg":"load complete"}
+{"level":"info","ts":1798312231.6990368,"logger":"admin","msg":"stopped previous server","address":"localhost:2019"}
+{"level":"info","ts":1798312231.7057292,"logger":"tls.obtain","msg":"acquiring lock","identifier":"finc.keepdata.net.br"}
+{"level":"info","ts":1798312231.7096474,"logger":"tls.obtain","msg":"lock acquired","identifier":"finc.keepdata.net.br"}
+{"level":"info","ts":1798312231.7102368,"logger":"tls.obtain","msg":"obtaining certificate","identifier":"finc.keepdata.net.br"}
+{"level":"info","ts":1798312231.7119722,"logger":"tls.obtain","msg":"acquiring lock","identifier":"api.keepdata.net.br"}
+{"level":"info","ts":1798312231.7136936,"logger":"http","msg":"waiting on internal rate limiter","identifiers":["finc.keepdata.net.br"],"ca":"https://acme-v02.api.letsencrypt.org/directory","account":""}
+{"level":"info","ts":1798312231.7142441,"logger":"http","msg":"done waiting on internal rate limiter","identifiers":["finc.keepdata.net.br"],"ca":"https://acme-v02.api.letsencrypt.org/directory","account":""}
+{"level":"info","ts":1798312231.714829,"logger":"http","msg":"using ACME account","account_id":"https://acme-v02.api.letsencrypt.org/acme/acct/4165158886","account_contact":[]}
+{"level":"info","ts":1798312231.714829,"logger":"tls.obtain","msg":"lock acquired","identifier":"api.keepdata.net.br"}
+{"level":"info","ts":1798312231.71544,"logger":"tls.obtain","msg":"obtaining certificate","identifier":"api.keepdata.net.br"}
+{"level":"info","ts":1798312231.7176838,"logger":"http","msg":"waiting on internal rate limiter","identifiers":["api.keepdata.net.br"],"ca":"https://acme-v02.api.letsencrypt.org/directory","account":""}
+{"level":"info","ts":1798312231.7176838,"logger":"http","msg":"done waiting on internal rate limiter","identifiers":["api.keepdata.net.br"],"ca":"https://acme-v02.api.letsencrypt.org/directory","account":""}
+{"level":"info","ts":1798312231.7176838,"logger":"http","msg":"using ACME account","account_id":"https://acme-v02.api.letsencrypt.org/acme/acct/4165158886","account_contact":[]}
+{"level":"info","ts":1798312232.7311065,"logger":"http.acme_client","msg":"trying to solve challenge","identifier":"finc.keepdata.net.br","challenge_type":"dns-01","ca":"https://acme-v02.api.letsencrypt.org/directory"}
+{"level":"info","ts":1798312232.7818353,"logger":"http.acme_client","msg":"trying to solve challenge","identifier":"api.keepdata.net.br","challenge_type":"dns-01","ca":"https://acme-v02.api.letsencrypt.org/directory"}
+{"level":"info","ts":1798312240.1773732,"logger":"http.acme_client","msg":"authorization finalized","identifier":"api.keepdata.net.br","authz_status":"valid"}
+{"level":"info","ts":1798312240.1779242,"logger":"http.acme_client","msg":"validations succeeded; finalizing order","order":"https://acme-v02.api.letsencrypt.org/acme/order/4165158886/599472431406"}
+{"level":"info","ts":1798312243.145615,"logger":"http.acme_client","msg":"got renewal info","names":["api.keepdata.net.br"],"window_start":1803416174,"window_end":1803571624,"selected_time":1803429653,"recheck_after":1798333530.145615,"explanation_url":""}
+{"level":"info","ts":1798312243.4921653,"logger":"http.acme_client","msg":"got renewal info","names":["api.keepdata.net.br"],"window_start":1803416174,"window_end":1803571624,"selected_time":1803544125,"recheck_after":1798332123.4921653,"explanation_url":""}
+{"level":"info","ts":1798312243.8500538,"logger":"http.acme_client","msg":"got renewal info","names":["api.keepdata.net.br"],"window_start":1803416174,"window_end":1803571624,"selected_time":1803509728,"recheck_after":1798331980.8500538,"explanation_url":""}
+{"level":"info","ts":1798312243.8505569,"logger":"http.acme_client","msg":"successfully downloaded available certificate chains","count":3,"first_url":"https://acme-v02.api.letsencrypt.org/acme/cert/0680eba3a33ad3fafc34a6c6b8611e9da593"}
+{"level":"info","ts":1798312243.8613172,"logger":"tls.obtain","msg":"certificate obtained successfully","identifier":"api.keepdata.net.br","issuer":"acme-v02.api.letsencrypt.org-directory"}
+{"level":"info","ts":1798312243.8613172,"logger":"tls.obtain","msg":"releasing lock","identifier":"api.keepdata.net.br"}
+{"level":"info","ts":1798312259.3294935,"logger":"http.acme_client","msg":"authorization finalized","identifier":"finc.keepdata.net.br","authz_status":"valid"}
+{"level":"info","ts":1798312259.3300116,"logger":"http.acme_client","msg":"validations succeeded; finalizing order","order":"https://acme-v02.api.letsencrypt.org/acme/order/4165158886/599472431166"}
+{"level":"info","ts":1798312263.4133723,"logger":"http.acme_client","msg":"got renewal info","names":["finc.keepdata.net.br"],"window_start":1803416194,"window_end":1803571643,"selected_time":1803507006,"recheck_after":1798332828.4133723,"explanation_url":""}
+{"level":"info","ts":1798312263.7843924,"logger":"http.acme_client","msg":"got renewal info","names":["finc.keepdata.net.br"],"window_start":1803416194,"window_end":1803571643,"selected_time":1803548721,"recheck_after":1798334874.7843924,"explanation_url":""}
+{"level":"info","ts":1798312264.1797755,"logger":"http.acme_client","msg":"got renewal info","names":["finc.keepdata.net.br"],"window_start":1803416194,"window_end":1803571643,"selected_time":1803569709,"recheck_after":1798332406.1797755,"explanation_url":""}
+{"level":"info","ts":1798312264.1797755,"logger":"http.acme_client","msg":"successfully downloaded available certificate chains","count":3,"first_url":"https://acme-v02.api.letsencrypt.org/acme/cert/063fdd63a0e270bf8359717efe567b49d6ed"}
+{"level":"info","ts":1798312264.1905003,"logger":"tls.obtain","msg":"certificate obtained successfully","identifier":"finc.keepdata.net.br","issuer":"acme-v02.api.letsencrypt.org-directory"}
+{"level":"info","ts":1798312264.1905003,"logger":"tls.obtain","msg":"releasing lock","identifier":"finc.keepdata.net.br"}
