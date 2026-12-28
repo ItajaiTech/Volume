@@ -1,0 +1,13 @@
+﻿<!doctype html>
+<html lang="pt-BR"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Certificados dos sistemas internos</title>
+<style>body{font:16px system-ui,sans-serif;max-width:760px;margin:48px auto;padding:0 20px;color:#172033}h1{color:#123b60}a.button{display:inline-block;background:#145a8d;color:white;padding:12px 18px;border-radius:6px;text-decoration:none;margin:8px 8px 8px 0}code{background:#eef2f5;padding:3px 6px;word-break:break-all}.box{background:#f3f7fa;padding:18px;border-radius:8px;margin:18px 0}</style>
+<h1>Acesso seguro aos sistemas internos</h1>
+<p>Instale uma única vez a raiz pública do Caddy neste computador. Ela permite que o navegador confie nos certificados de <b>kdt.local</b>, <b>financeiro.local</b>, <b>volume.local</b>, <b>ponto.local</b> e demais sites emitidos por esta autoridade, inclusive quando forem renovados.</p>
+<div class="box"><h2>Instalação para Chrome e Edge (sem administrador)</h2><ol><li>Baixe os dois arquivos abaixo para a mesma pasta.</li><li>Abra <b>Instalar certificado.cmd</b> com duplo clique.</li><li>Confirme a janela do Windows, se aparecer. Feche e reabra o navegador.</li></ol><p>O instalador verifica a impressão SHA-256 antes de adicionar a raiz ao repositório confiável do usuário atual. Não precisa senha de administrador.</p></div>
+<a class="button" href="caddy-local-root.cer" download>Baixar certificado raiz (.cer)</a><a class="button" href="install-caddy-root.ps1" download>Baixar instalador verificado (.ps1)</a><a class="button" href="instalar-certificado.cmd" download>Baixar instalador para duplo clique (.cmd)</a>
+<div class="box"><h2>Verificação</h2><p>SHA-256 do certificado:</p><code>D762A4B03D6AC3295772FFCD8EA434996F7E600475F82E34EB13E610A86EE225</code><p>Assunto: <code>CN=Caddy Local Authority - 2026 ECC Root</code></p><p>O arquivo contém somente a parte pública; nunca instale/distribua arquivos .key.</p></div>
+<div class="box"><h2>Firefox</h2><p>Se o Firefox continuar exibindo alerta, habilite <code>security.enterprise_roots.enabled</code> em <code>about:config</code> e reinicie o Firefox; ou importe o arquivo .cer em Configurações → Privacidade e segurança → Certificados → Ver certificados → Autoridades e marque confiança para identificar sites.</p></div>
+<p>Este portal fornece a CA. Os nomes dos sistemas também precisam resolver para <code>192.168.1.10</code>.</p>
+</html>
+

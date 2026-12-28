@@ -1,0 +1,14 @@
+﻿# Instala apenas o certificado público raiz do Caddy no repositório confiável do computador.
+$ErrorActionPreference = 'Stop'
+$expectedSha256 = 'D762A4B03D6AC3295772FFCD8EA434996F7E600475F82E34EB13E610A86EE225'
+$certPath = Join-Path $PSScriptRoot 'caddy-local-root.cer'
+$actualSha256 = (Get-FileHash -Algorithm SHA256 -LiteralPath $certPath).Hash
+if ($actualSha256 -ne $expectedSha256) { throw 'SHA-256 divergente: não instale este certificado.' }
+$cert = [System.Security.Cryptography.X509Certificates.X509Certificate2]::new($certPath)
+if ($cert.Subject -ne 'CN=Caddy Local Authority - 2026 ECC Root' -or $cert.Thumbprint -ne 'E8BBCD76277E4FB2DD5B595888E35FE3E7B6F571') { throw 'Identidade da raiz inesperada.' }
+$principal = [Security.Principal.WindowsPrincipal][Security.Principal.WindowsIdentity]::GetCurrent()
+if (-not $principal.IsInRole([Security.Principal.WindowsBuiltInRole]::Administrator)) { throw 'Execute o PowerShell como Administrador.' }
+$store = Get-Item 'Cert:\LocalMachine\Root'
+if ($store.Certificates | Where-Object Thumbprint -EQ $cert.Thumbprint) { 'A raiz Caddy já está instalada.'; exit 0 }
+Import-Certificate -FilePath $certPath -CertStoreLocation 'Cert:\LocalMachine\Root' | Out-Null
+'Raiz Caddy instalada no repositório LocalMachine\Root.'
