@@ -54,6 +54,18 @@ https://volume.local {
 
 https://volume.test {
 	tls internal
+	@refreshVolume {
+		method GET
+		path /atualizar-volume
+	}
+	route @refreshVolume {
+		header {
+			Clear-Site-Data `"cache"`
+			Cache-Control "no-store"
+			Content-Type "text/html; charset=utf-8"
+		}
+		respond `<!doctype html><html lang="pt-BR"><meta charset="utf-8"><title>Volume</title><body style="font:20px system-ui;margin:10%"><h1>Volume</h1><p>O navegador recebeu o pedido de limpeza do cache deste site.</p><a href="/user/upload?atualizado=1">Abrir Volume</a></body></html>` 200
+	}
 	reverse_proxy http://127.0.0.1:6100 {
 		header_up X-Forwarded-Proto https
 	}
