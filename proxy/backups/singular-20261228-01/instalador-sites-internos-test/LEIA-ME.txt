@@ -1,0 +1,16 @@
+INSTALADOR DOS SITES INTERNOS .TEST
+
+Este pacote preserva o servidor 192.168.1.10 e configura:
+financeiro.test, volume.test, ponto.test, util.test, kdt.test e rma.test.
+
+Ele instala a autoridade certificadora publica do Caddy no Windows e atualiza
+o arquivo hosts. Nenhuma chave privada esta incluida.
+
+COMO USAR
+1. Extraia todo o ZIP.
+2. Clique duas vezes em instalar-sites-internos.cmd.
+3. Autorize a execucao como Administrador.
+4. Feche e reabra Chrome ou Edge.
+
+O instalador cria um backup datado do arquivo hosts antes de altera-lo.
+

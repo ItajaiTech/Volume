@@ -43,16 +43,16 @@ https://ponto.admin {
 }
 
 # Volume: .test is canonical; .local remains only as a compatibility redirect.
-http://volume.local, http://volume.test, http://volumes.test {
-	redir https://volumes.test{uri} 308
+http://volume.local, http://volume.test {
+	redir https://volume.test{uri} 308
 }
 
-https://volume.local, https://volume.test {
+https://volume.local {
 	tls internal
-	redir https://volumes.test{uri} 308
+	redir https://volume.test{uri} 308
 }
 
-https://volumes.test {
+https://volume.test {
 	tls internal
 	reverse_proxy http://127.0.0.1:6100 {
 		header_up X-Forwarded-Proto https

@@ -1,0 +1,16 @@
+Instalacao individual sem administrador (Chrome/Edge):
+1. Abra http://192.168.1.10 no computador conectado a rede interna.
+2. Baixe caddy-local-root.cer e instalar-certificado.cmd para a mesma pasta.
+3. Execute instalar-certificado.cmd com duplo clique e aceite a confirmacao do Windows.
+4. Feche e reabra o navegador.
+
+O script verifica o SHA-256 antes de instalar a raiz publica no armazenamento CurrentUser\Root. Este arquivo .cer nao contem chave privada.
+Para todos os usuarios do computador: abra PowerShell como Administrador e rode .\install-caddy-root.ps1 -AllUsers.
+
+Firefox: ative security.enterprise_roots.enabled em about:config e reinicie, ou importe o .cer em Configuracoes > Privacidade e seguranca > Certificados > Ver certificados > Autoridades e marque confianca para identificar sites.
+
+CA: CN=Caddy Local Authority - 2026 ECC Root
+Thumbprint: 7F8AA55A4DA02300E983A9E86205EEDF7E5CCA84
+SHA-256: 936C95A14CA89A691607DF42A37BA2B6E3E41EBDFAB7587F65FB2185191BA4EA
+Validade: 26/12/2026 a 03/11/2036
+Nunca distribua root.key nem intermediate.key.
