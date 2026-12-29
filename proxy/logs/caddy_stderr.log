@@ -28,3 +28,103 @@
 {"level":"info","ts":1798574970.5604143,"msg":"autosaved config (load with --resume flag)","file":"C:\\Users\\WillianMiranda\\AppData\\Roaming\\Caddy\\autosave.json"}
 {"level":"info","ts":1798574970.5604143,"msg":"serving initial configuration"}
 {"level":"info","ts":1798574970.5764608,"logger":"tls","msg":"finished cleaning storage units"}
+{"level":"info","ts":1798577370.3893535,"logger":"tls","msg":"certificate is in configured renewal window based on expiration date","subjects":["ponto.local"],"expiration":1798591569,"ari_cert_id":"","next_ari_update":null,"renew_check_interval":600,"window_start":-6795364578.8713455,"window_end":-6795364578.8713455,"remaining":14198.6106465}
+{"level":"info","ts":1798577370.3929036,"logger":"tls","msg":"certificate is in configured renewal window based on expiration date","subjects":["financeiro.test"],"expiration":1798591569,"ari_cert_id":"","next_ari_update":null,"renew_check_interval":600,"window_start":-6795364578.8713455,"window_end":-6795364578.8713455,"remaining":14198.6070963}
+{"level":"info","ts":1798577370.3948724,"logger":"tls","msg":"certificate is in configured renewal window based on expiration date","subjects":["kdt.local"],"expiration":1798591569,"ari_cert_id":"","next_ari_update":null,"renew_check_interval":600,"window_start":-6795364578.8713455,"window_end":-6795364578.8713455,"remaining":14198.6051276}
+{"level":"info","ts":1798577370.3975675,"logger":"tls","msg":"certificate is in configured renewal window based on expiration date","subjects":["volume.local"],"expiration":1798591569,"ari_cert_id":"","next_ari_update":null,"renew_check_interval":600,"window_start":-6795364578.8713455,"window_end":-6795364578.8713455,"remaining":14198.6024325}
+{"level":"info","ts":1798577370.3995602,"logger":"tls","msg":"certificate is in configured renewal window based on expiration date","subjects":[],"expiration":1798591569,"ari_cert_id":"","next_ari_update":null,"renew_check_interval":600,"window_start":-6795364578.8713455,"window_end":-6795364578.8713455,"remaining":14198.6004397}
+{"level":"info","ts":1798577370.4016147,"logger":"tls","msg":"certificate is in configured renewal window based on expiration date","subjects":["kdt.test"],"expiration":1798591569,"ari_cert_id":"","next_ari_update":null,"renew_check_interval":600,"window_start":-6795364578.8713455,"window_end":-6795364578.8713455,"remaining":14198.5983853}
+{"level":"info","ts":1798577370.403658,"logger":"tls","msg":"certificate is in configured renewal window based on expiration date","subjects":["ponto.admin"],"expiration":1798591569,"ari_cert_id":"","next_ari_update":null,"renew_check_interval":600,"window_start":-6795364578.8713455,"window_end":-6795364578.8713455,"remaining":14198.596342}
+{"level":"info","ts":1798577370.4067006,"logger":"tls","msg":"certificate is in configured renewal window based on expiration date","subjects":["ponto.test"],"expiration":1798591569,"ari_cert_id":"","next_ari_update":null,"renew_check_interval":600,"window_start":-6795364578.8713455,"window_end":-6795364578.8713455,"remaining":14198.5932994}
+{"level":"info","ts":1798577370.4087102,"logger":"tls","msg":"certificate is in configured renewal window based on expiration date","subjects":["financeiro.local"],"expiration":1798591569,"ari_cert_id":"","next_ari_update":null,"renew_check_interval":600,"window_start":-6795364578.8713455,"window_end":-6795364578.8713455,"remaining":14198.5912898}
+{"level":"info","ts":1798577370.411482,"logger":"tls","msg":"certificate is in configured renewal window based on expiration date","subjects":["volume.test"],"expiration":1798591569,"ari_cert_id":"","next_ari_update":null,"renew_check_interval":600,"window_start":-6795364578.8713455,"window_end":-6795364578.8713455,"remaining":14198.5885178}
+{"level":"info","ts":1798577370.4134457,"logger":"tls.cache.maintenance","msg":"certificate expires soon; queuing for renewal","identifiers":["ponto.local"],"remaining":14198.5865543}
+{"level":"info","ts":1798577370.4141142,"logger":"tls.cache.maintenance","msg":"certificate expires soon; queuing for renewal","identifiers":["financeiro.test"],"remaining":14198.5858856}
+{"level":"info","ts":1798577370.414836,"logger":"tls.cache.maintenance","msg":"certificate expires soon; queuing for renewal","identifiers":["kdt.local"],"remaining":14198.585164}
+{"level":"info","ts":1798577370.4154246,"logger":"tls.cache.maintenance","msg":"certificate expires soon; queuing for renewal","identifiers":["volume.local"],"remaining":14198.5845755}
+{"level":"info","ts":1798577370.4154246,"logger":"tls.cache.maintenance","msg":"certificate expires soon; queuing for renewal","identifiers":["192.168.1.10"],"remaining":14198.5845755}
+{"level":"info","ts":1798577370.4160757,"logger":"tls.cache.maintenance","msg":"certificate expires soon; queuing for renewal","identifiers":["kdt.test"],"remaining":14198.5839241}
+{"level":"info","ts":1798577370.4167192,"logger":"tls.cache.maintenance","msg":"certificate expires soon; queuing for renewal","identifiers":["ponto.admin"],"remaining":14198.5832809}
+{"level":"info","ts":1798577370.4173148,"logger":"tls.cache.maintenance","msg":"certificate expires soon; queuing for renewal","identifiers":["ponto.test"],"remaining":14198.5826851}
+{"level":"info","ts":1798577370.4173148,"logger":"tls.cache.maintenance","msg":"certificate expires soon; queuing for renewal","identifiers":["financeiro.local"],"remaining":14198.5826851}
+{"level":"info","ts":1798577370.4179542,"logger":"tls.cache.maintenance","msg":"certificate expires soon; queuing for renewal","identifiers":["volume.test"],"remaining":14198.5820458}
+{"level":"info","ts":1798577370.4179542,"logger":"tls.cache.maintenance","msg":"attempting certificate renewal","identifiers":["volume.test"],"remaining":14198.5820458}
+{"level":"info","ts":1798577370.4154246,"logger":"tls.cache.maintenance","msg":"attempting certificate renewal","identifiers":["kdt.local"],"remaining":14198.5845755}
+{"level":"info","ts":1798577370.4173148,"logger":"tls.cache.maintenance","msg":"attempting certificate renewal","identifiers":["kdt.test"],"remaining":14198.5826851}
+{"level":"info","ts":1798577370.414836,"logger":"tls.cache.maintenance","msg":"attempting certificate renewal","identifiers":["financeiro.test"],"remaining":14198.585164}
+{"level":"info","ts":1798577370.4173148,"logger":"tls.cache.maintenance","msg":"attempting certificate renewal","identifiers":["ponto.admin"],"remaining":14198.5826851}
+{"level":"info","ts":1798577370.4160757,"logger":"tls.cache.maintenance","msg":"attempting certificate renewal","identifiers":["volume.local"],"remaining":14198.5839241}
+{"level":"info","ts":1798577370.4179542,"logger":"tls.cache.maintenance","msg":"attempting certificate renewal","identifiers":["ponto.test"],"remaining":14198.5820458}
+{"level":"info","ts":1798577370.414836,"logger":"tls.cache.maintenance","msg":"attempting certificate renewal","identifiers":["ponto.local"],"remaining":14198.585164}
+{"level":"info","ts":1798577370.4179542,"logger":"tls.cache.maintenance","msg":"attempting certificate renewal","identifiers":["financeiro.local"],"remaining":14198.5820458}
+{"level":"info","ts":1798577370.4160757,"logger":"tls.cache.maintenance","msg":"attempting certificate renewal","identifiers":["192.168.1.10"],"remaining":14198.5839241}
+{"level":"info","ts":1798577370.449293,"logger":"tls.renew","msg":"acquiring lock","identifier":"volume.local"}
+{"level":"info","ts":1798577370.449293,"logger":"tls.renew","msg":"acquiring lock","identifier":"kdt.local"}
+{"level":"info","ts":1798577370.449293,"logger":"tls.renew","msg":"acquiring lock","identifier":"volume.test"}
+{"level":"info","ts":1798577370.449293,"logger":"tls.renew","msg":"acquiring lock","identifier":"kdt.test"}
+{"level":"info","ts":1798577370.4504588,"logger":"tls.renew","msg":"acquiring lock","identifier":"financeiro.test"}
+{"level":"info","ts":1798577370.4538484,"logger":"tls.renew","msg":"acquiring lock","identifier":"ponto.local"}
+{"level":"info","ts":1798577370.4538484,"logger":"tls.renew","msg":"acquiring lock","identifier":"financeiro.local"}
+{"level":"info","ts":1798577370.4538484,"logger":"tls.renew","msg":"acquiring lock","identifier":"ponto.admin"}
+{"level":"info","ts":1798577370.4544384,"logger":"tls.renew","msg":"lock acquired","identifier":"volume.local"}
+{"level":"info","ts":1798577370.4544384,"logger":"tls.renew","msg":"acquiring lock","identifier":"192.168.1.10"}
+{"level":"info","ts":1798577370.456646,"logger":"tls.renew","msg":"lock acquired","identifier":"kdt.local"}
+{"level":"info","ts":1798577370.456646,"logger":"tls.renew","msg":"acquiring lock","identifier":"ponto.test"}
+{"level":"info","ts":1798577370.4572048,"logger":"tls.renew","msg":"lock acquired","identifier":"volume.test"}
+{"level":"info","ts":1798577370.4595225,"logger":"tls.renew","msg":"lock acquired","identifier":"kdt.test"}
+{"level":"info","ts":1798577370.4613116,"logger":"tls.renew","msg":"renewing certificate","identifier":"volume.local","remaining":14198.5386886}
+{"level":"info","ts":1798577370.4618762,"logger":"tls.renew","msg":"lock acquired","identifier":"financeiro.test"}
+{"level":"info","ts":1798577370.4635346,"logger":"tls.renew","msg":"lock acquired","identifier":"ponto.local"}
+{"level":"info","ts":1798577370.4646688,"logger":"tls.renew","msg":"renewing certificate","identifier":"kdt.local","remaining":14198.5353312}
+{"level":"info","ts":1798577370.4658113,"logger":"tls.renew","msg":"lock acquired","identifier":"financeiro.local"}
+{"level":"info","ts":1798577370.4680917,"logger":"tls.renew","msg":"renewing certificate","identifier":"volume.test","remaining":14198.5319084}
+{"level":"info","ts":1798577370.4680917,"logger":"tls.renew","msg":"lock acquired","identifier":"ponto.admin"}
+{"level":"info","ts":1798577370.469217,"logger":"tls.renew","msg":"renewing certificate","identifier":"kdt.test","remaining":14198.5307829}
+{"level":"info","ts":1798577370.4703708,"logger":"tls.renew","msg":"lock acquired","identifier":"192.168.1.10"}
+{"level":"info","ts":1798577370.4714923,"logger":"tls.renew","msg":"lock acquired","identifier":"ponto.test"}
+{"level":"info","ts":1798577370.4726188,"logger":"tls.renew","msg":"renewing certificate","identifier":"financeiro.test","remaining":14198.5273813}
+{"level":"info","ts":1798577370.4732027,"logger":"tls.renew","msg":"renewing certificate","identifier":"ponto.local","remaining":14198.5267973}
+{"level":"info","ts":1798577370.4748642,"logger":"tls.renew","msg":"renewing certificate","identifier":"financeiro.local","remaining":14198.525136}
+{"level":"info","ts":1798577370.4765294,"logger":"tls.renew","msg":"renewing certificate","identifier":"ponto.admin","remaining":14198.5234707}
+{"level":"info","ts":1798577370.47765,"logger":"tls.renew","msg":"renewing certificate","identifier":"192.168.1.10","remaining":14198.5223501}
+{"level":"info","ts":1798577370.4787605,"logger":"tls.renew","msg":"renewing certificate","identifier":"ponto.test","remaining":14198.5212395}
+{"level":"info","ts":1798577370.507746,"logger":"tls.renew","msg":"certificate renewed successfully","identifier":"kdt.test","issuer":"local"}
+{"level":"info","ts":1798577370.5083535,"logger":"tls.renew","msg":"certificate renewed successfully","identifier":"kdt.local","issuer":"local"}
+{"level":"info","ts":1798577370.5107539,"logger":"tls.renew","msg":"releasing lock","identifier":"kdt.local"}
+{"level":"info","ts":1798577370.510128,"logger":"tls.renew","msg":"releasing lock","identifier":"kdt.test"}
+{"level":"info","ts":1798577370.5140781,"logger":"tls","msg":"reloading managed certificate","identifiers":["kdt.local"]}
+{"level":"info","ts":1798577370.509494,"logger":"tls.renew","msg":"certificate renewed successfully","identifier":"financeiro.test","issuer":"local"}
+{"level":"info","ts":1798577370.5107539,"logger":"tls.renew","msg":"certificate renewed successfully","identifier":"ponto.test","issuer":"local"}
+{"level":"info","ts":1798577370.5148892,"logger":"tls","msg":"reloading managed certificate","identifiers":["kdt.test"]}
+{"level":"info","ts":1798577370.516007,"logger":"tls.renew","msg":"certificate renewed successfully","identifier":"financeiro.local","issuer":"local"}
+{"level":"info","ts":1798577370.5154407,"logger":"tls.renew","msg":"certificate renewed successfully","identifier":"volume.local","issuer":"local"}
+{"level":"info","ts":1798577370.517137,"logger":"tls.renew","msg":"releasing lock","identifier":"volume.local"}
+{"level":"info","ts":1798577370.5154407,"logger":"tls.renew","msg":"releasing lock","identifier":"ponto.test"}
+{"level":"info","ts":1798577370.5154407,"logger":"tls.renew","msg":"certificate renewed successfully","identifier":"ponto.admin","issuer":"local"}
+{"level":"info","ts":1798577370.5148892,"logger":"tls.renew","msg":"certificate renewed successfully","identifier":"ponto.local","issuer":"local"}
+{"level":"info","ts":1798577370.516007,"logger":"tls.renew","msg":"certificate renewed successfully","identifier":"volume.test","issuer":"local"}
+{"level":"info","ts":1798577370.5165582,"logger":"tls.renew","msg":"certificate renewed successfully","identifier":"192.168.1.10","issuer":"local"}
+{"level":"info","ts":1798577370.5165582,"logger":"tls.renew","msg":"releasing lock","identifier":"financeiro.local"}
+{"level":"info","ts":1798577370.5154407,"logger":"tls.renew","msg":"releasing lock","identifier":"financeiro.test"}
+{"level":"info","ts":1798577370.5205443,"logger":"tls","msg":"reloading managed certificate","identifiers":["financeiro.local"]}
+{"level":"info","ts":1798577370.5182762,"logger":"tls","msg":"reloading managed certificate","identifiers":["ponto.test"]}
+{"level":"info","ts":1798577370.5188508,"logger":"tls.renew","msg":"releasing lock","identifier":"ponto.admin"}
+{"level":"info","ts":1798577370.5188508,"logger":"tls.renew","msg":"releasing lock","identifier":"ponto.local"}
+{"level":"info","ts":1798577370.5216625,"logger":"tls","msg":"reloading managed certificate","identifiers":["ponto.admin"]}
+{"level":"info","ts":1798577370.5222278,"logger":"tls","msg":"reloading managed certificate","identifiers":["ponto.local"]}
+{"level":"info","ts":1798577370.5177076,"logger":"tls","msg":"reloading managed certificate","identifiers":["volume.local"]}
+{"level":"info","ts":1798577370.5205443,"logger":"tls","msg":"reloading managed certificate","identifiers":["financeiro.test"]}
+{"level":"info","ts":1798577370.5194042,"logger":"tls.renew","msg":"releasing lock","identifier":"volume.test"}
+{"level":"info","ts":1798577370.5199776,"logger":"tls.renew","msg":"releasing lock","identifier":"192.168.1.10"}
+{"level":"info","ts":1798577370.5222278,"logger":"tls.cache","msg":"replaced certificate in cache","subjects":["kdt.test"],"new_expiration":1798620571}
+{"level":"info","ts":1798577370.5239038,"logger":"tls","msg":"reloading managed certificate","identifiers":["192.168.1.10"]}
+{"level":"info","ts":1798577370.5239038,"logger":"tls","msg":"reloading managed certificate","identifiers":["volume.test"]}
+{"level":"info","ts":1798577370.5239038,"logger":"tls.cache","msg":"replaced certificate in cache","subjects":["ponto.test"],"new_expiration":1798620571}
+{"level":"info","ts":1798577370.5222278,"logger":"tls.cache","msg":"replaced certificate in cache","subjects":["kdt.local"],"new_expiration":1798620571}
+{"level":"info","ts":1798577370.5250242,"logger":"tls.cache","msg":"replaced certificate in cache","subjects":["volume.local"],"new_expiration":1798620571}
+{"level":"info","ts":1798577370.5250242,"logger":"tls.cache","msg":"replaced certificate in cache","subjects":["financeiro.test"],"new_expiration":1798620571}
+{"level":"info","ts":1798577370.5261261,"logger":"tls.cache","msg":"replaced certificate in cache","subjects":["ponto.admin"],"new_expiration":1798620571}
+{"level":"info","ts":1798577370.5261261,"logger":"tls.cache","msg":"replaced certificate in cache","subjects":["financeiro.local"],"new_expiration":1798620571}
+{"level":"info","ts":1798577370.526707,"logger":"tls.cache","msg":"replaced certificate in cache","subjects":["volume.test"],"new_expiration":1798620571}
+{"level":"info","ts":1798577370.5272684,"logger":"tls.cache","msg":"replaced certificate in cache","subjects":["ponto.local"],"new_expiration":1798620571}
+{"level":"info","ts":1798577370.528962,"logger":"tls.cache","msg":"replaced certificate in cache","subjects":["192.168.1.10"],"new_expiration":1798620571}
