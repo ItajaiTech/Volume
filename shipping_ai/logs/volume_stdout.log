@@ -17,5 +17,5 @@ Requirement already satisfied: tzdata in .\.venv\Lib\site-packages (from pandas-
 Requirement already satisfied: et-xmlfile in .\.venv\Lib\site-packages (from openpyxl->-r C:\Volume\shipping_ai\requirements.txt (line 3)) (2.0.0)
 Requirement already satisfied: cffi>=2.0.0 in .\.venv\Lib\site-packages (from cryptography->-r C:\Volume\shipping_ai\requirements.txt (line 6)) (2.1.1)
 Requirement already satisfied: pycparser in .\.venv\Lib\site-packages (from cffi>=2.0.0->cryptography->-r C:\Volume\shipping_ai\requirements.txt (line 6)) (3.12)
-Iniciando Volume em http://volumes.test:6100
+Iniciando Volume em http://volume.test:6100
 Bind interno: http://0.0.0.0:6100
